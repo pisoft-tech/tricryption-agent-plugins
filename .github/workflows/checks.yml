@@ -1,0 +1,33 @@
+name: checks
+
+on:
+  push:
+
+permissions:
+  contents: read
+
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # No third-party action: the commit is fetched by this step itself, with the run's own token.
+      - name: Fetch the commit
+        env:
+          RUN_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git init -q .
+          auth="$(printf 'x-access-token:%s' "$RUN_TOKEN" | base64 -w0)"
+          git -c http.extraheader="Authorization: basic $auth" fetch -q --depth 1 \
+            "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
+      - name: Compile the scripts
+        # The bytecode goes outside the checkout: the static checks read every file in it.
+        env:
+          PYTHONPYCACHEPREFIX: ${{ runner.temp }}/pycache
+        run: python3 -m py_compile checks/static_checks.py checks/mcp_probe.py plugins/tricryption-integrate/scripts/preflight.py
+      - name: Check the shell wrapper
+        run: sh -n plugins/tricryption-integrate/scripts/grant.sh
+      - name: Static checks
+        run: python3 -B checks/static_checks.py

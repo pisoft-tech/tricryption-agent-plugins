@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "tricryption": {
+      "command": "docker",
+      "args": [
+        "exec",
+        "-i",
+        "tricryption-agent-eval-mcp",
+        "/usr/local/libexec/tricryption/mcp-adapter",
+        "stdio"
+      ]
+    }
+  }
+}
