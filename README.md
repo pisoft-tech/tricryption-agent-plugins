@@ -17,9 +17,9 @@ The adapter's tools grant READ and nothing else.
 ## The release this repository is pinned to
 
 [`PIN.json`](PIN.json) names the Tricryption release these plugins were built and checked against,
-`8.1.0+4365.g41cff7a0` (its tag `release-8.1.0+4365.g41cff7a0`): the MCP adapter wheel's and its
+`8.1.0+4591.g73726518` (its tag `release-8.1.0+4591.g73726518`): the MCP adapter wheel's and its
 lock's sha256, each image archive's sha256 as the release records it, the adapter's tool contract
-(**1.5.0**), the REST Gateway contract its refusal codes pass through from (**1.14.0**), and the tool
+(**1.6.0**), the REST Gateway contract its refusal codes pass through from (**1.15.0**), and the tool
 names and refusal codes of that tool contract.
 
 ## From the release to the adapter's tools
@@ -32,7 +32,7 @@ they name `<kit-dir>`.
 
    ```sh
    (cd <release-dir>/index && sha256sum -c SHA256SUMS)
-   git worktree add --detach <kit-dir> release-8.1.0+4365.g41cff7a0
+   git worktree add --detach <kit-dir> release-8.1.0+4591.g73726518
    ```
 
 2. **Bring up the instance `agent` and add the adapter.** `check` ends `CHECK: OK`, with a line
@@ -68,7 +68,7 @@ they name `<kit-dir>`.
    python3 checks/mcp_probe.py plugins/tricryption-protected-data/.mcp.json --pin PIN.json
    ```
 
-   It prints `initialize: tricryption-protected-documents 1.5.0` and the tools of the grant.
+   It prints `initialize: tricryption-protected-documents 1.6.0` and the tools of the grant.
 
 6. **Point the agent's host at `plugins/tricryption-protected-data`**, as the host's plugin
    documentation describes. The host must run on the machine where the instance runs and be allowed
@@ -91,7 +91,7 @@ No model session checks anything here.
   [`.github/workflows/checks.yml`](.github/workflows/checks.yml) (no third-party action, no secret but
   the run's own token): the manifests, the agent plugin's inertness, the developer plugin's lack of an
   MCP server, the pin, and what this repository must never hold or say. With `--release
-  <release-dir> --snapshot <tools-1.5.0.json>` it also compares `PIN.json` with the release's own
+  <release-dir> --snapshot <tools-1.6.0.json>` it also compares `PIN.json` with the release's own
   index and archives, and with the tool contract's snapshot.
 - [`checks/mcp_probe.py`](checks/mcp_probe.py) and the preflight, against a running instance.
 - Each host's own manifest validator, where it runs without a sign-in.

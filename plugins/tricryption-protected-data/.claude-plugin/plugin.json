@@ -1,6 +1,6 @@
 {
   "name": "tricryption-protected-data",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Work with Tricryption-protected documents through the Tricryption MCP adapter's tools, and read a refusal by the layer that gave it. Connects to the adapter of a Tricryption evaluation stack (instance agent) over stdio; carries no credential, no grant writer and no script.",
   "author": {
     "name": "Pi-Soft"

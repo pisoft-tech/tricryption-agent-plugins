@@ -1,37 +1,37 @@
 {
-  "release": "8.1.0+4365.g41cff7a0",
-  "tag": "release-8.1.0+4365.g41cff7a0",
-  "gatewayContract": "1.14.0",
-  "toolContract": "1.5.0",
+  "release": "8.1.0+4591.g73726518",
+  "tag": "release-8.1.0+4591.g73726518",
+  "gatewayContract": "1.15.0",
+  "toolContract": "1.6.0",
   "server": "tricryption-protected-documents",
   "wheel": {
-    "name": "tricryption_mcp_adapter-1.5.0-py3-none-any.whl",
-    "sha256": "bfed5c88f95c125f2972db39394864c97b85af2852a699c7cc14c35661117278"
+    "name": "tricryption_mcp_adapter-1.6.0-py3-none-any.whl",
+    "sha256": "b78d524d7e2fa28e5452a7c15406f6d24efc2b22342815d9940d8cb21b533def"
   },
   "lock": {
-    "name": "tricryption_mcp_adapter-1.5.0-requirements.lock",
+    "name": "tricryption_mcp_adapter-1.6.0-requirements.lock",
     "sha256": "5f58f9185a3d20b753b66674e34074a1d7e434a574aa68262a6f698ccf30c05b"
   },
   "images": [
     {
-      "archive": "tricryption-console-8.1.0-4365.g41cff7a0.tar",
-      "image": "tricryption-eval/console:8.1.0-4365.g41cff7a0",
-      "sha256": "18890dadd0dcc512d882caa18e85fb6f1b30005026fae9cc43ead0a348ec61c4"
+      "archive": "tricryption-console-8.1.0-4591.g73726518.tar",
+      "image": "tricryption-eval/console:8.1.0-4591.g73726518",
+      "sha256": "289fb2775e5ac31998799c06c1b8914c36976ea0bbdaab0e909f9e019ba7c137"
     },
     {
-      "archive": "tricryption-gateway-8.1.0-4365.g41cff7a0.tar",
-      "image": "tricryption-eval/gateway:8.1.0-4365.g41cff7a0",
-      "sha256": "ada74984e2dd0026d5ffd8d67b8e3ae2fbb1b23dd2c895be665a2d60a71fced0"
+      "archive": "tricryption-gateway-8.1.0-4591.g73726518.tar",
+      "image": "tricryption-eval/gateway:8.1.0-4591.g73726518",
+      "sha256": "6914360c7645ce8ff9520d1f90e2b1b6be0ca8eb0f4c006d5e72fa1f56630cb9"
     },
     {
-      "archive": "tricryption-init-8.1.0-4365.g41cff7a0.tar",
-      "image": "tricryption-eval/init:8.1.0-4365.g41cff7a0",
-      "sha256": "de1086812b75f99b8d2cdefc851648020b60c6f99cb4664113c45b5f5c5711d2"
+      "archive": "tricryption-init-8.1.0-4591.g73726518.tar",
+      "image": "tricryption-eval/init:8.1.0-4591.g73726518",
+      "sha256": "478a4b6d47629757e5788e9e9c34d5faaa0eed42c306ccdfc6c46b946bee275f"
     },
     {
-      "archive": "tricryption-mcp-adapter-8.1.0-4365.g41cff7a0.tar",
-      "image": "tricryption-eval/mcp-adapter:8.1.0-4365.g41cff7a0",
-      "sha256": "7db747a12ac6d27dcf7b0d123b7bc40056c3e00d8a304faeb2feed5bc9d5ffb4"
+      "archive": "tricryption-mcp-adapter-8.1.0-4591.g73726518.tar",
+      "image": "tricryption-eval/mcp-adapter:8.1.0-4591.g73726518",
+      "sha256": "e00cabb82903d804447bf34ce60c767c0b6359931296557da45d975528844582"
     }
   ],
   "tools": [
@@ -143,5 +143,5 @@
       "TOKEN_REJECTED"
     ]
   },
-  "codesPassedThrough": "Gateway contract 1.14.0"
+  "codesPassedThrough": "Gateway contract 1.15.0"
 }

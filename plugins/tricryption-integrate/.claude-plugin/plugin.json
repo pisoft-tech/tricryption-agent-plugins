@@ -1,6 +1,6 @@
 {
   "name": "tricryption-integrate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "For the developer or operator who sets up a Tricryption evaluation stack for an agent host: bring up the instance, add the MCP adapter, check the stack with a preflight, and write a task grant with the adapter container's own program. Never installed where the agent runs.",
   "author": {
     "name": "Pi-Soft"
